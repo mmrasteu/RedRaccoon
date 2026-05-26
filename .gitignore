@@ -3,6 +3,7 @@
 docker-compose.override.yml
 
 # Symfony
+/app/.env*
 /app/.env
 /app/.env.local
 /app/.env.local.php
